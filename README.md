@@ -10,4 +10,4 @@ Frontend Engineer · 7년차
 
 **Tech** TypeScript · React · Vite · pnpm · Turborepo · Module Federation · Vitest · Playwright · Claude Code · MCP
 
-**Open Source** [Storybook docs #22256](https://github.com/storybookjs/storybook/pull/22256)
+**Open Source** [Playwright #44787](https://github.com/microsoft/playwright/pull/44787) · [Storybook docs #22256](https://github.com/storybookjs/storybook/pull/22256)
