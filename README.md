@@ -8,6 +8,11 @@ Frontend Engineer · 7년차
 - **구조 전환 2회** — 서브모듈 → 모노레포 → Module Federation 통합 프론트엔드
 - **복잡한 입력 UI** — Monaco + ANTLR4 쿼리 에디터, 스트리밍 AI 기능 UI
 
+**만든 서비스**
+
+- [손끝말씀](https://bibletype-two.vercel.app) — 말씀을 한 글자씩 손끝으로 새기는 성경 필사
+- [엄마의 냉장고](https://moms-fridge.pages.dev) — 엄마 목소리로 듣는 우리 집 레시피
+
 **Tech** TypeScript · React · Vite · pnpm · Turborepo · Module Federation · Vitest · Playwright · Claude Code · MCP
 
 **Open Source** [Playwright #44787](https://github.com/microsoft/playwright/pull/44787) · [Storybook docs #22256](https://github.com/storybookjs/storybook/pull/22256)
